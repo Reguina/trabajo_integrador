@@ -1,4 +1,4 @@
-Predicción de churn bancario.
+Predicción de churn bancario
 
 Trabajo práctico integrador de la materia Implementación de modelos de aprendizaje automático (2026).
 
